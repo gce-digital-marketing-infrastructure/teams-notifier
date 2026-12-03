@@ -15,6 +15,9 @@ jobs:
   release-please:
     runs-on: ubuntu-latest
     steps:
+      - name: Temporary failure test
+        run: exit 1
+
       - uses: googleapis/release-please-action@v5
         id: release
         with:
